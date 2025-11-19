@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produtos | Korall</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/navbar.css" />
+  <link rel="stylesheet" href="/css/products.css" />
+</head>
+
+<body class="has-floating-nav page-products">
+
+  <nav class="navbar">
+    <div class="nav-containers">
+      <a href="/" class="logo">
+        <img src="/img/logo/logo.svg" alt="Logo Korall" class="logo-imgs">
+      </a>
+      <div class="nav-center">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="/sobre">Sobre</a></li>
+          <li><a href="/products.html">Produtos</a></li>
+          <li><a href="/#korall-faq-section">Contato</a></li>
+          <li class="mobile-auth-buttons" data-login-wrapper>
+            <a href="/login.html" class="auth-btns signup-btns js-login-link">Entrar</a>
+          </li>
+          <li class="mobile-profile" data-profile-wrapper="mobile" style="display: none;">
+            <a href="/perfil" class="auth-btns profile-btn js-profile-link" aria-label="Minha conta">
+              <i class="fa-solid fa-user"></i>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+      <div class="auth-buttons">
+        <a href="/login.html" class="auth-btns signup-btns js-login-link">Entrar</a>
+        <div class="profile-menu" data-profile-wrapper="desktop" style="display: none;">
+          <button type="button" class="auth-btns profile-btn js-profile-link js-profile-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Minha conta">
+            <i class="fa-solid fa-user"></i>
+          </button>
+          <div class="profile-dropdown" data-profile-dropdown tabindex="-1">
+            <div class="profile-info">
+              <p class="profile-name" data-profile-name>Minha conta</p>
+              <p class="profile-email" data-profile-email></p>
+            </div>
+            <div class="profile-summary">
+              <span><strong data-profile-cart-count>0</strong> itens</span>
+              <span data-profile-cart-total>R$ 0,00</span>
+            </div>
+            <div class="profile-actions">
+              <a href="/perfil" class="profile-link">Ver perfil</a>
+              <a href="/perfil#carrinho" class="profile-link">Abrir carrinho</a>
+              <a href="/logout" class="profile-logout">Sair</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="prod-hero">
+    <div class="prod-hero__content">
+      <p class="prod-hero__eyebrow">Coleção viva • ciência azul</p>
+      <h1>Produtos Korall</h1>
+      <p>Autocuidado sustentável inspirado na pureza da água 🌊</p>
+      <div class="prod-hero__badges">
+        <span>Vegano</span>
+        <span>Refilável</span>
+        <span>Dermatologicamente testado</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="filter-tabs" aria-label="Categorias principais">
+    <div class="filter-tabs__container">
+      <span class="filter-tabs__label">Explorar por categoria:</span>
+      <div class="filter-tabs__actions">
+        <button class="filtro ativo" type="button" data-categoria="tudo">Tudo</button>
+        <button class="filtro" type="button" data-categoria="cabelos">Cabelos</button>
+        <button class="filtro" type="button" data-categoria="pele">Pele</button>
+        <button class="filtro" type="button" data-categoria="corpo">Corpo</button>
+        <button class="filtro" type="button" data-categoria="infantil">Infantil</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYOUT: FILTROS + PRODUTOS -->
+  <main class="layout">
+    <aside class="sidebar-filtros">
+      <div class="filtros-card">
+        <div class="filtros-header">
+          <div>
+            <p class="filtros-eyebrow">Refine a vitrine</p>
+            <h2>Filtros</h2>
+            <p class="filtros-subtitulo">Combine texturas, ingredientes e necessidades específicas.</p>
+          </div>
+          <button type="button" id="limpar-filtros" class="btn-limpar">Limpar tudo</button>
+        </div>
+
+        <!-- Categorias -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Categorias ▾</button>
+          <ul class="filtro-opcoes">
+            <li><label><input type="checkbox" value="cabelos" data-tipo="categoria"> Cabelos</label></li>
+            <li><label><input type="checkbox" value="pele" data-tipo="categoria"> Pele</label></li>
+            <li><label><input type="checkbox" value="corpo" data-tipo="categoria"> Corpo</label></li>
+            <li><label><input type="checkbox" value="infantil" data-tipo="categoria"> Infantil</label></li>
+          </ul>
+        </div>
+
+        <!-- Gênero -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Gênero ▾</button>
+          <ul class="filtro-opcoes">
+            <li><label><input type="checkbox" value="feminino" data-tipo="genero"> Feminino</label></li>
+            <li><label><input type="checkbox" value="masculino" data-tipo="genero"> Masculino</label></li>
+            <li><label><input type="checkbox" value="unissex" data-tipo="genero"> Unissex</label></li>
+          </ul>
+        </div>
+
+        <!-- Tamanho -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Tamanho ▾</button>
+          <ul class="filtro-opcoes">
+            <li><label><input type="checkbox" value="pequeno" data-tipo="tamanho"> Pequeno (até 100ml)</label></li>
+            <li><label><input type="checkbox" value="medio" data-tipo="tamanho"> Médio (100ml - 300ml)</label></li>
+            <li><label><input type="checkbox" value="grande" data-tipo="tamanho"> Grande (300ml+)</label></li>
+          </ul>
+        </div>
+
+        <!-- Tipo de Cabelo -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Tipo de Cabelo ▾</button>
+          <ul class="filtro-opcoes">
+            <li><label><input type="checkbox" value="liso" data-tipo="cabelos"> Liso</label></li>
+            <li><label><input type="checkbox" value="ondulado" data-tipo="cabelos"> Ondulado</label></li>
+            <li><label><input type="checkbox" value="cacheado" data-tipo="cabelos"> Cacheado</label></li>
+            <li><label><input type="checkbox" value="crespo" data-tipo="cabelos"> Crespo</label></li>
+          </ul>
+        </div>
+
+        <!-- Tipo de Pele -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Tipo de Pele ▾</button>
+          <ul class="filtro-opcoes">
+            <li><label><input type="checkbox" value="seca" data-tipo="pele"> Seca</label></li>
+            <li><label><input type="checkbox" value="oleosa" data-tipo="pele"> Oleosa</label></li>
+            <li><label><input type="checkbox" value="mista" data-tipo="pele"> Mista</label></li>
+            <li><label><input type="checkbox" value="sensivel" data-tipo="pele"> Sensível</label></li>
+          </ul>
+        </div>
+
+        <!-- Sustentabilidade -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Sustentabilidade ▾</button>
+          <ul class="filtro-opcoes">
+            <li><label><input type="checkbox" value="vegano" data-tipo="sustentabilidade"> 100% Vegano</label></li>
+            <li><label><input type="checkbox" value="crueltyfree" data-tipo="sustentabilidade"> Cruelty-Free</label>
+            </li>
+            <li><label><input type="checkbox" value="reciclavel" data-tipo="sustentabilidade"> Embalagem
+                Reciclável</label></li>
+          </ul>
+        </div>
+
+        <!-- Preço -->
+        <div class="filtro-grupo">
+          <button class="filtro-titulo">Preço</button>
+          <div class="preco-range">
+            <label>Min: <input type="number" id="preco-min" placeholder="0"></label>
+            <label>Max: <input type="number" id="preco-max" placeholder="500"></label>
+          </div>
+        </div>
+
+        <!-- Botão final -->
+        <div class="filtro-aplicar">
+          <button id="aplicar-filtros">Aplicar Filtros</button>
+        </div>
+      </div>
+    </aside>
+
+    <section id="produtos-grid" class="prod-grid">
+      <!-- Os produtos serão inseridos aqui via JS -->
+    </section>
+
+  </main>
+
+  <section class="paginacao-produtos my-5">
+    <div class="pagination-container d-flex justify-content-center align-items-center gap-3">
+      <!-- Seta esquerda -->
+      <button class="btn btn-outline-secondary seta-paginacao" id="seta-esquerda">
+        &larr;
+      </button>
+
+      <!-- Quadrados numerados -->
+      <div class="d-flex gap-2">
+        <button class="btn btn-light quadrado-pagina">1</button>
+        <button class="btn btn-light quadrado-pagina">2</button>
+        <button class="btn btn-light quadrado-pagina">3</button>
+        <button class="btn btn-light quadrado-pagina">4</button>
+        <button class="btn btn-light quadrado-pagina">5</button>
+      </div>
+
+      <!-- Seta direita -->
+      <button class="btn btn-outline-secondary seta-paginacao" id="seta-direita">
+        &rarr;
+      </button>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-cta pt-5 pb-5">
+        <div class="row">
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="fas fa-phone"></i>
+              <div class="cta-text">
+                <h4>Entre em Contato</h4>
+                <span>+55 98 76543-2106</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="far fa-envelope-open"></i>
+              <div class="cta-text">
+                <h4>Email</h4>
+                <span>Korall@info.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="cta-text">
+                <h4>Korall HQ</h4>
+                <span>Florianópolis • SC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-content pt-5 pb-5">
+        <div class="row">
+          <div class="col-xl-4 col-lg-4 mb-50">
+            <div class="footer-widget">
+              <div class="footer-logo">
+                <a href="/"><img src="/img/logo/logo.svg" alt="Logo Korall"></a>
+              </div>
+              <div class="footer-text">
+                <p>Nossa missão vai além de oferecer produtos de alta performance — cuidamos de você e do planeta.</p>
+              </div>
+              <div class="footer-social-icon">
+                <span>Siga a Korall</span>
+                <a href="#"><i class="fab fa-facebook-f facebook-bg"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube youtube-bg"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
+            <div class="footer-widget">
+              <div class="footer-widget-heading">
+                <h3>Links úteis</h3>
+              </div>
+              <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre">Sobre</a></li>
+                <li><a href="/products.html">Produtos</a></li>
+                <li><a href="/#korall-faq-section">Contato</a></li>
+                <li><a href="/perfil">Minha conta</a></li>
+                <li><a href="/perfil#carrinho">Carrinho</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4 col-md-6 mb-50">
+            <div class="footer-widget">
+              <div class="footer-widget-heading">
+                <h3>Receba novidades</h3>
+              </div>
+              <div class="footer-text mb-25">
+                <p>Preencha o formulário abaixo para receber promoções exclusivas e conteúdos especiais da Korall.</p>
+              </div>
+              <div class="subscribe-form">
+                <form action="#">
+                  <input type="email" placeholder="Email" required>
+                  <button><i class="fab fa-telegram-plane"></i></button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-6 col-lg-6 text-center text-lg-left">
+            <div class="copyright-text">
+              <p>&copy; Korall 2025 • Todos os direitos reservados.</p>
+            </div>
+          </div>
+          <div class="col-xl-6 col-lg-6 d-none d-lg-block text-right">
+            <div class="footer-menu">
+              <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre">Sobre</a></li>
+                <li><a href="/products.html">Produtos</a></li>
+                <li><a href="/#korall-faq-section">Contato</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/auth-status.js" defer></script>
+  <script src="/js/cart.js" defer></script>
+  <script src="/js/products.js" defer></script>
+</body>
+
+</html>

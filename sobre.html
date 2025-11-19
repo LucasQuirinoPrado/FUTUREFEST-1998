@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KORALL</title>
+ 
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+ 
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+ 
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="/css/sobre.css">
+</head>
+ 
+<body>
+  <!-- NAVBAR -->
+    <nav class="navbar">
+    <div class="nav-containers">
+      <a href="/" class="logo">
+        <img src="/img/logo/logo.svg" alt="Logo Korall" class="logo-imgs">
+      </a>
+      <div class="nav-center">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="/sobre">Sobre</a></li>
+          <li><a href="/products.html">Produtos</a></li>
+          <li><a href="/#korall-faq-section">Contato</a></li>
+          <li class="mobile-auth-buttons" data-login-wrapper>
+            <a href="/login.html" class="auth-btns signup-btns js-login-link">Entrar</a>
+          </li>
+          <li class="mobile-profile" data-profile-wrapper="mobile" style="display: none;">
+            <a href="/perfil" class="auth-btns profile-btn js-profile-link" aria-label="Minha conta">
+              <i class="fa-solid fa-user"></i>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+      <div class="auth-buttons">
+        <a href="/login.html" class="auth-btns signup-btns js-login-link">Entrar</a>
+        <div class="profile-menu" data-profile-wrapper="desktop" style="display: none;">
+          <button type="button" class="auth-btns profile-btn js-profile-link js-profile-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Minha conta">
+            <i class="fa-solid fa-user"></i>
+          </button>
+          <div class="profile-dropdown" data-profile-dropdown tabindex="-1">
+            <div class="profile-info">
+              <p class="profile-name" data-profile-name>Minha conta</p>
+              <p class="profile-email" data-profile-email></p>
+            </div>
+            <div class="profile-summary">
+              <span><strong data-profile-cart-count>0</strong> itens</span>
+              <span data-profile-cart-total>R$ 0,00</span>
+            </div>
+            <div class="profile-actions">
+              <a href="/perfil" class="profile-link">Ver perfil</a>
+              <a href="/perfil#carrinho" class="profile-link">Abrir carrinho</a>
+              <a href="/logout" class="profile-logout">Sair</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </nav>
+ 
+  <!-- SEÇÃO SOBRE -->
+  <section class="sobre-section container">
+    <div class="texto-sobre">
+      <h1 class="h1-texto">Nascemos do desejo</h1>
+      <p class="h2-texto">
+        Nascemos do desejo de transformar o cuidado pessoal em um ato de consciência ambiental.
+        A Korall surgiu da necessidade de oferecer produtos que cuidam não apenas de você, mas também
+        do planeta que chamamos de casa. <br><br>
+        Nossa missão é democratizar o acesso a produtos sustentáveis, provando que é possível cuidar
+        de si mesmo sem comprometer o futuro das próximas gerações. Somos certificados B-Corp e nos
+        orgulhamos de cada passo dado em direção a um mundo mais consciente.
+      </p>
+    </div>
+ 
+    <div class="imagem-sobre">
+      <img src="/img/sobre1.jpg" alt="Imagem sobre a Korall">
+    </div>
+  </section>
+ 
+  <!-- CARDS -->
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card team-card">
+          <img src="/img/sobre1.jpg" class="card-img-top" alt="Imagem do Card 1">
+          <div class="card-body">
+            <h5 class="card-title">Nossa Missão: Cuidar de Você e do Planeta</h5>
+            <p class="card-text">
+              A Korall é uma B-Corp focada em criar produtos sustentáveis que respeitam os oceanos e a natureza.
+              Oferecemos itens de autocuidado com ingredientes naturais e embalagens biodegradáveis.
+            </p>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-md-4 mb-3">
+        <div class="card team-card">
+          <img src="/img/sobre2.jpg" class="card-img-top" alt="Imagem do Card 2">
+          <div class="card-body">
+            <h5 class="card-title">Produtos Sustentáveis Inspirados pelos Mares</h5>
+            <p class="card-text">
+              Nossos produtos são feitos para cuidar de você e do meio ambiente. Shampoos sólidos,
+  cremes biodegradáveis e cosméticos naturais que respeitam a vida marinha e o planeta,
+  promovendo um cuidado mais consciente.
+            </p>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-md-4 mb-3">
+        <div class="card team-card">
+          <img src="/img/sobre3.jpg" class="card-img-top" alt="Imagem do Card 3">
+          <div class="card-body">
+            <h5 class="card-title">Inovação e Sustentabilidade: A Korall Faz a Diferença</h5>
+            <p class="card-text">
+              Desenvolvemos produtos inovadores como garrafas biodegradáveis e canudos comestíveis,
+              sempre com o objetivo de proteger o planeta e oferecer soluções ecológicas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-cta pt-5 pb-5">
+        <div class="row">
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="fas fa-phone"></i>
+              <div class="cta-text">
+                <h4>Entre em Contato</h4>
+                <span>+55 98 76543-2106</span>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="far fa-envelope-open"></i>
+              <div class="cta-text">
+                <h4>Email</h4>
+                <span>Korall@info.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="footer-content pt-5 pb-5">
+        <div class="row">
+          <div class="col-xl-4 col-lg-4 mb-50">
+            <div class="footer-widget">
+              <div class="footer-logo">
+                <a href="index.html"><img src="/img/logo/logo.svg" alt="Logo Korall"></a>
+              </div>
+              <div class="footer-text">
+                <p>Nossa missão vai além de oferecer produtos de alta performance — entregamos soluções
+                  que cuidam de você e do planeta. Cada fórmula é pensada com responsabilidade ambiental,
+                  ingredientes seguros e propósito real.</p>
+              </div>
+              <div class="footer-social-icon">
+                <span>Siga a Korall</span>
+                <a href="#"><i class="fab fa-facebook-f facebook-bg"></i></a>
+                <a href="#"><i class="fab fa-twitter twitter-bg"></i></a>
+                <a href="#"><i class="fab fa-google-plus-g google-bg"></i></a>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
+            <div class="footer-widget">
+              <div class="footer-widget-heading">
+                <h3>Links úteis</h3>
+              </div>
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Contato</a></li>
+              </ul>
+            </div>
+          </div>
+ 
+          <div class="col-xl-4 col-lg-4 col-md-6 mb-50">
+            <div class="footer-widget">
+              <div class="footer-widget-heading">
+                <h3>Receba novidades</h3>
+              </div>
+              <div class="footer-text mb-25">
+                <p>Preencha o formulário abaixo para receber promoções exclusivas e conteúdos especiais da Korall.</p>
+              </div>
+              <div class="subscribe-form">
+                <form action="#">
+                  <input type="text" placeholder="Email Address">
+                  <button><i class="fab fa-telegram-plane"></i></button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="copyright-area">
+      <div class="container text-center">
+        <p>Copyright &copy; 2025, Todos os direitos reservados - Korall</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
