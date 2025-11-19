@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página Inicial</title>
+
+  <!-- CSS de terceiros -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="/css/navbar.css" />
+  <link rel="stylesheet" href="/css/index.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-containers">
+      <a href="/" class="logo">
+        <img src="/img/logo/logo.svg" alt="Logo Korall" class="logo-imgs">
+      </a>
+      <div class="nav-center">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="/sobre">Sobre</a></li>
+          <li><a href="/products.html">Produtos</a></li>
+          <li><a href="/#korall-faq-section">Contato</a></li>
+          <li class="mobile-auth-buttons" data-login-wrapper>
+            <a href="/login.html" class="auth-btns signup-btns js-login-link">Entrar</a>
+          </li>
+          <li class="mobile-profile" data-profile-wrapper="mobile" style="display: none;">
+            <a href="/perfil" class="auth-btns profile-btn js-profile-link" aria-label="Minha conta">
+              <i class="fa-solid fa-user"></i>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+      <div class="auth-buttons">
+        <a href="/login.html" class="auth-btns signup-btns js-login-link">Entrar</a>
+        <div class="profile-menu" data-profile-wrapper="desktop" style="display: none;">
+          <button type="button" class="auth-btns profile-btn js-profile-link js-profile-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Minha conta">
+            <i class="fa-solid fa-user"></i>
+          </button>
+          <div class="profile-dropdown" data-profile-dropdown tabindex="-1">
+            <div class="profile-info">
+              <p class="profile-name" data-profile-name>Minha conta</p>
+              <p class="profile-email" data-profile-email></p>
+            </div>
+            <div class="profile-summary">
+              <span><strong data-profile-cart-count>0</strong> itens</span>
+              <span data-profile-cart-total>R$ 0,00</span>
+            </div>
+            <div class="profile-actions">
+              <a href="/perfil" class="profile-link">Ver perfil</a>
+              <a href="/perfil#carrinho" class="profile-link">Abrir carrinho</a>
+              <a href="/logout" class="profile-logout">Sair</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </nav>
+
+
+  <section id="hero" class="hero">
+    <video id="background-video" muted autoplay playsinline></video>
+    <div class="hero-content">
+      <h1>SUSTAINABILITY IN A BOTTLE</h1>
+      <a href="/products.html" class="cta-button">Compre KORALL</a>
+    </div>
+  </section>
+
+  <section id="presentation" class="presentation">
+    <div class="textleft">
+      <h1>O Futuro é Sustentável<br>E Começa Agora</h1>
+      <a href="/products.html" class="cts-button">Compre KORALL</a>
+    </div>
+    <div class="img">
+      <img src="img/presentation.png" alt="Perfume Aroma" loading="lazy" decoding="async">
+      <div class="text-overlay">
+        <h2>UNIMOS INOVAÇÃO<br>E RESPEITO<br>AO PLANETA<br><strong>Porque cada escolha conta.</strong></h2>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="korall-showcase" class="korall-showcase">
+    <div class="korall-showcase-grid">
+
+      <div class="korall-card">
+        <img src="/img/categ/2.png" alt="Essenciais Korall">
+        <div class="korall-text">
+          <h2>Essenciais Korall</h2>
+          <a href="#" class="korall-btn">Shop The Latest</a>
+        </div>
+      </div>
+
+      <div class="korall-card">
+        <img src="/img/categ/3.png" alt="Hidratação e Nutrição">
+        <div class="korall-text">
+          <h2>Hidratação &amp; Nutrição</h2>
+          <a href="#" class="korall-btn">Shop Your Favorites</a>
+        </div>
+      </div>
+
+      <div class="korall-card">
+        <img src="/img/categ/4.png" alt="Ritual de Bem-Estar">
+        <div class="korall-text">
+          <h2>Ritual de Bem-Estar</h2>
+          <a href="#" class="korall-btn">Shop The Ritual</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <section id="krl-intro" class="krl-intro">
+    <div class="krl-intro-content">
+      <h2>Nosso Instagram</h2>
+      <p>
+        Inspire-se com a Korall 🌊✨ <br />
+        Veja nossos produtos sustentáveis em ação e descubra como pequenas
+        escolhas transformam o mundo.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="krl-mosaic krl-fullbleed" aria-label="Korall hero mosaic">
+    <!-- A -->
+    <figure class="krl-tile krl-a">
+      <div class="krl-bg" style="background-image: url('/img/inst/a.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-a" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-cap">
+        <span class="krl-eyebrow">ESSÊNCIA DO</span>
+        <h3 class="krl-title">BRASIL</h3>
+      </figcaption>
+    </figure>
+
+    <!-- B -->
+    <figure class="krl-tile krl-b">
+      <div class="krl-bg" style="background-image: url('/img/inst/b.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-b" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-cap krl-right">
+        <p class="krl-block">DO BRASIL<br />COMO SEDA</p>
+      </figcaption>
+    </figure>
+
+    <!-- C (alto, 2 linhas) -->
+    <figure class="krl-tile krl-c">
+      <div class="krl-bg" style="background-image: url('/img/inst/c.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-c" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-card">
+        <h4>O AROMA QUE TODOS QUEREM.</h4>
+      </figcaption>
+    </figure>
+
+    <!-- D -->
+    <figure class="krl-tile krl-d">
+      <div class="krl-bg" style="background-image: url('/img/inst/d.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-d" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+    </figure>
+
+    <!-- E -->
+    <figure class="krl-tile krl-e">
+      <div class="krl-bg" style="background-image: url('/img/inst/e.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-e" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+    </figure>
+
+    <!-- F -->
+    <figure class="krl-tile krl-f">
+      <div class="krl-bg" style="background-image: url('/img/inst/f.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-f" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-cap">
+        <p class="krl-small">SENTIDOS EM CHOQUE</p>
+      </figcaption>
+    </figure>
+
+    <!-- G -->
+    <figure class="krl-tile krl-g">
+      <div class="krl-bg" style="background-image: url('/img/inst/g.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-g" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-cap krl-bottom-right">
+        <p class="krl-small">MUNDO AFORA</p>
+      </figcaption>
+    </figure>
+
+    <!-- H -->
+    <figure class="krl-tile krl-h">
+      <div class="krl-bg" style="background-image: url('/img/inst/h.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-h" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-cap">
+        <p class="krl-stack">NUTRIÇÃO<br />PARA<br />A<br />PELE</p>
+      </figcaption>
+    </figure>
+
+    <!-- IJ (novo: une I + J) -->
+    <figure class="krl-tile krl-ij">
+      <div class="krl-bg" style="background-image: url('/img/inst/ij.jpg')"></div>
+      <a class="krl-ig" href="https://instagram.com/seu-link-ij" target="_blank" aria-label="Ver no Instagram">
+        <svg viewBox="0 0 24 24" class="krl-ig-icon" aria-hidden="true">
+          <path
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+        </svg>
+      </a>
+      <figcaption class="krl-cap krl-center">
+        <h3 class="krl-title">ATMOSFERA</h3>
+        <p class="krl-small krl-dim">PURIFICA. RESTAURA</p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="korall-faq-section" class="korall-faq-section">
+    <div class="container korall-faq-container">
+      <div class="row g-5">
+        <!-- FAQ -->
+        <div class="col-lg-8">
+          <h2 class="korall-faq-title">Dúvidas Frequentes</h2>
+          <div class="accordion korall-faq" id="korallFaq">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  Os produtos da Korall são veganos?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="faqOne"
+                data-bs-parent="#korallFaq">
+                <div class="accordion-body">
+                  Sim 🌿 Todos os nossos produtos são 100% veganos e livres de testes em animais.
+                  Utilizamos apenas ingredientes de origem natural, certificados e com impacto ambiental reduzido.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  As embalagens são recicláveis?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="faqTwo"
+                data-bs-parent="#korallFaq">
+                <div class="accordion-body">
+                  Sim, 98% das embalagens da Korall são recicláveis e parte delas utiliza plástico coletado de oceanos.
+                  Também oferecemos refis sustentáveis para reduzir ainda mais o descarte.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Onde posso encontrar os produtos Korall?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="faqThree"
+                data-bs-parent="#korallFaq">
+                <div class="accordion-body">
+                  Você pode adquirir os produtos diretamente em nosso site ou em lojas parceiras selecionadas.
+                  Trabalhamos para que nossa linha esteja presente em boutiques e spas sustentáveis pelo Brasil.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqFour">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                  A Korall faz envios internacionais?
+                </button>
+              </h2>
+              <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="faqFour"
+                data-bs-parent="#korallFaq">
+                <div class="accordion-body">
+                  Atualmente, realizamos envios apenas dentro do Brasil, mas já estamos estruturando nossa logística
+                  verde
+                  para expandir de forma responsável para outros países.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="col-lg-4">
+          <div class="korall-sidebar">
+            <div class="korall-newsletter">
+              <h4>Newsletter</h4>
+              <p>Receba novidades, promoções e conteúdos sobre beleza consciente.</p>
+              <form>
+                <input type="email" class="form-control" placeholder="Seu e-mail">
+                <button type="submit" class="btn btn-subscribe">Inscrever-se</button>
+              </form>
+            </div>
+
+            <div class="korall-sale-box">
+              <h5>SEASON</h5>
+              <h2>SALE</h2>
+              <p>Descontos exclusivos em kits de verão 🌞</p>
+              <a href="#" class="btn btn-light">Comprar Agora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-cta pt-5 pb-5">
+        <div class="row">
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="fas fa-phone"></i>
+              <div class="cta-text">
+                <h4>Entre em Contato</h4>
+                <span>+55 98 76543-2106</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-md-4 mb-30">
+            <div class="single-cta">
+              <i class="far fa-envelope-open"></i>
+              <div class="cta-text">
+                <h4>Email</h4>
+                <span>Korall@info.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-content pt-5 pb-5">
+        <div class="row">
+          <div class="col-xl-4 col-lg-4 mb-50">
+            <div class="footer-widget">
+              <div class="footer-logo">
+                <a href="index.html"><img src="/img/logo/logo.svg"></a>
+              </div>
+              <div class="footer-text">
+                <p>Nossa missão vai além de oferecer produtos de alta performance entregamos soluções que cuidam de você
+                  e do planeta. Cada fórmula é pensada com responsabilidade ambiental, ingredientes seguros e propósito
+                  real. Mais do que beleza, promovemos bem-estar consciente.</p>
+              </div>
+              <div class="footer-social-icon">
+                <span>Siga a Korall</span>
+                <a href="#"><i class="fab fa-facebook-f facebook-bg"></i></a>
+                <a href="#"><i class="fab fa-twitter twitter-bg"></i></a>
+                <a href="#"><i class="fab fa-google-plus-g google-bg"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
+            <div class="footer-widget">
+              <div class="footer-widget-heading">
+                <h3>Links úteis</h3>
+              </div>
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">about</a></li>
+                <li><a href="#">services</a></li>
+                <li><a href="#">portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Our Services</a></li>
+                <li><a href="#">Expert Team</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Latest News</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4 col-md-6 mb-50">
+            <div class="footer-widget">
+              <div class="footer-widget-heading">
+                <h3>Receba novidades</h3>
+              </div>
+              <div class="footer-text mb-25">
+                <p>Preencha o formulário abaixo para receber promoções exclusivas e conteúdos especiais da Korall.</p>
+              </div>
+              <div class="subscribe-form">
+                <form action="#">
+                  <input type="text" placeholder="Email Address">
+                  <button><i class="fab fa-telegram-plane"></i></button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-6 col-lg-6 text-center text-lg-left">
+            <div class="copyright-text">
+              <p>Copyright &copy; 2018, All Right Reserved <a href="https://codepen.io/anupkumar92/">Anup</a></p>
+            </div>
+          </div>
+          <div class="col-xl-6 col-lg-6 d-none d-lg-block text-right">
+            <div class="footer-menu">
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Policy</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- GSAP + Plugins + Lenis + SplitType -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.43/bundled/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+
+  <!-- Script principal -->
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/auth-status.js" defer></script>
+  <script src="/js/index.js" defer></script>
+</body>
+
+</html>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const videoElement = document.getElementById("background-video");
+
+    // Defina o caminho do vídeo único
+    const videoSource = "vid/hero.mp4";
+
+    // Carrega e habilita o loop
+    videoElement.src = videoSource;
+    videoElement.loop = true;
+    videoElement.play();
+  });
+</script>
+
+<style>
+  #background-video {
+    background-color: black;
+    /* Fundo preto para evitar fundo cinza */
+    width: 100%;
+    height: auto;
+    opacity: 1;
+    /* Garante opacidade constante */
+  }
+</style>
+<script>
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const sections = document.querySelectorAll('.section');
+
+  // Function to update active nav link
+  function updateActiveNav() {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.clientHeight;
+      if (window.scrollY >= (sectionTop - 200)) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  }
+
+  // Listen for scroll events
+  window.addEventListener('scroll', updateActiveNav);
+
+  // Mobile menu toggle functionality
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinksContainer = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    navLinksContainer.classList.toggle('active');
+  });
+
+  // Close mobile menu when clicking on a link
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      navLinksContainer.classList.remove('active');
+    });
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!menuToggle.contains(e.target) && !navLinksContainer.contains(e.target)) {
+      navLinksContainer.classList.remove('active');
+    }
+  });
+</script>
